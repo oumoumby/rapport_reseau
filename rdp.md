@@ -1,6 +1,6 @@
 # TP : Configuration et utilisation de Remote Desktop Protocol (RDP)
 
-## Auteur: Oumou kalsoum Mbaye - Mbaye Thiang
+### Auteur: Oumou kalsoum Mbaye - Mbaye Thiang
 
 ## Introduction
 

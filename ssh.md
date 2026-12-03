@@ -1,5 +1,7 @@
 # TP : Mise en place du protocole SSH
 
+### Auteur: Oumou kalsoum Mbaye - Mbaye Thiang
+
 Objectif : comprendre comment utiliser SSH pour accéder à une machine distante de façon sécurisée : toutes les données échangées entre les deux machines sont chiffrées.
 
 Pour ce TP, le serveur est une machine virtuelle VirtualBox sous Ubuntu 26.04.1 LTS, nommée oumou-VirtualBox, joignable à l’adresse 192.168.1.53 avec le compte oumou. Le client est un poste Windows du même réseau local, d’adresse 192.168.1.104.
