@@ -1,5 +1,7 @@
 # TP : Configuration et utilisation de VNC et noVNC
 
+## Auteur: Oumou kalsoum Mbaye - Mbaye Thiang
+
 ## Partie 1 : Installation et configuration du serveur VNC
 
 ### 1. Mise à jour de la machine

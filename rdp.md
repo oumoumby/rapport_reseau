@@ -1,5 +1,7 @@
 # TP : Configuration et utilisation de Remote Desktop Protocol (RDP)
 
+## Auteur: Oumou kalsoum Mbaye - Mbaye Thiang
+
 ## Introduction
 
 Ce TP a pour but de configurer et d’utiliser le protocole RDP (Remote Desktop Protocol) afin d’accéder à un ordinateur à distance. Nous avons d’abord activé le Bureau à distance sur une machine Windows 11 Professionnel, puis nous nous y sommes connectés depuis un client Windows et un client Linux (Remmina). Enfin, nous avons testé l’accès à une machine virtuelle Ubuntu sous VirtualBox. Ce rapport présente les étapes réalisées et les captures d’écran correspondantes.
